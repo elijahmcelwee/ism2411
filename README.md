@@ -1,5 +1,3 @@
-# ISM2411 — Python for Business
-
 **Name:** Elijah McElwee
 
 **Semester:** Fall 2026
@@ -13,9 +11,13 @@ Each folder corresponds to one module.
 
 ## Modules
 
+- `week05/` — Conditionals: tiered discount calculator
+- `week06/` — Loops: sales report with sum, average, max
 - `week07/` — Functions: calculate_tax, apply_discount
 
 ## How to Run
 
-Each script is standalone. Open a terminal and run: 
+Each script is standalone. Open a terminal and run:
+```
 python3 week07/functions.py
+```
